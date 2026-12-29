@@ -65,12 +65,13 @@
 
 通过不同聚类数的实验比较，发现最优聚类数为 4，而非数据集原有的 5 个类别。
 
-在指定聚类数为 5 时，实验结果如下：
+在指定聚类数为 5 时，实验结果如下（聚类在全部样本上完成，外部分类指标按训练集与测试集分别计算）：
 
-- Adjusted Rand Index（ARI）：0.4888；
-- Normalized Mutual Information（NMI）：0.5306；
-- 聚类映射后的 Accuracy：0.9160；
-- Balanced Accuracy：0.3907。
+- 测试集 Adjusted Rand Index（ARI）：0.4888；
+- 测试集 Normalized Mutual Information（NMI）：0.5306；
+- 映射后训练集 Accuracy：0.9160；
+- 映射后训练集 Balanced Accuracy：0.3907；
+- 映射后训练集 Macro-F1：0.3749。
 
 尽管聚类映射后的整体准确率较高，但 Class 3、Class 4 和 Class 5 的召回率均为 0，说明聚类结果主要反映了多数类别的分布结构，对少数类别的区分能力不足。
 
@@ -168,6 +169,7 @@
 | 评价指标 | 测试集结果 |
 |---|---|
 | Accuracy | 0.9467 |
+| Balanced Accuracy | 0.9447 |
 | Macro-F1 | 0.9439 |
 | Weighted-F1 | 0.9472 |
 
