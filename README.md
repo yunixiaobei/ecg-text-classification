@@ -218,9 +218,11 @@
 dataset/
 ├── ECG5000_TRAIN.txt          # 训练集 500 × 141
 ├── ECG5000_TEST.txt           # 测试集 4500 × 141
-├── bbc/                       # 去重后的 BBC News 全文语料
-├── bbc-fulltext.zip           # 原始 BBC 全文数据
-└── bbc_raw/                   # BBC 词袋版数据，本项目未使用
+├── ECG5000.zip                # UCR 原始归档，包含上述两个文件
+├── bbc/                       # BBC News 全文语料，共 2225 篇
+├── bbc-fulltext.zip           # BBC 全文原始压缩包
+├── bbc.zip                    # BBC 词袋版压缩包，本项目未使用
+└── bbc_raw/                   # BBC 词袋版解压数据，本项目未使用
 
 notebooks/
 ├── 01_ECG5000数据读取与检查.ipynb
