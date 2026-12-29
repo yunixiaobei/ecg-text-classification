@@ -1,0 +1,19 @@
+emb=100 seed=42 val_F1=0.9487 acc=0.9498 ep=25
+emb=100 seed=7 val_F1=0.9646 acc=0.9655 ep=25
+emb=100 seed=2024 val_F1=0.9614 acc=0.9467 ep=16
+emb=200 seed=42 val_F1=0.9615 acc=0.9404 ep=21
+emb=200 seed=7 val_F1=0.9516 acc=0.9498 ep=22
+emb=200 seed=2024 val_F1=0.9550 acc=0.9530 ep=14
+emb=300 seed=42 val_F1=0.9750 acc=0.9687 ep=15
+emb=300 seed=7 val_F1=0.9517 acc=0.9530 ep=7
+emb=300 seed=2024 val_F1=0.9660 acc=0.9498 ep=12
+
+--- 汇总 ---
+             mean     std     min     max
+embed_dim                                
+100        0.9582  0.0084  0.9487  0.9646
+200        0.9560  0.0050  0.9516  0.9615
+300        0.9642  0.0117  0.9517  0.9750
+
+总耗时 872s
+DONE
